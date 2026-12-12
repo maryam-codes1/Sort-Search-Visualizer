@@ -1,0 +1,1 @@
+# No extra libraries needed. This project only uses Python built-in modules (tkinter, random).
